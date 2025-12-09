@@ -1,6 +1,6 @@
 # ArrowSpawner
 
-Die Klasse ´ArrowSpawner´ ist dafür zuständig, automatisch einen neuen Pfeil am Bogen zu erzeugen, sobald der Spieler den Bogen hält und kein Pfeil eingespannt ist.  
+Die Klasse `ArrowSpawner` ist dafür zuständig, automatisch einen neuen Pfeil am Bogen zu erzeugen, sobald der Spieler den Bogen hält und kein Pfeil eingespannt ist.  
 Außerdem entfernt sie den Pfeil wieder, wenn der Bogen losgelassen wird.
 
 ---
