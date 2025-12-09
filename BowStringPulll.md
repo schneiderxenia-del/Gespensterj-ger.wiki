@@ -1,4 +1,4 @@
-# XRPullInteractable
+# BowStringPull
 
 Ermöglicht das Ziehen einer Bogensehne in VR.
 
