@@ -1,11 +1,11 @@
-# GhostDirector
+# GhostManager
 
 Verwaltet das Spawning aller Geister.
 
 ## Aufgaben
 - zufällige Spawn-Punkte auf Surface Collider
 - Skalierung der Schwierigkeit über Zeit
-- Level-Multiplikator durch GameManagerVR
+- Level-Multiplikator durch GameManager
 - Ordnung der aktiven Geister
 
 ## Spawn-Logik
