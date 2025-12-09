@@ -1,6 +1,6 @@
 # ArrowImpact
 
-Die Klasse **ArrowImpact** steuert das Verhalten eines Pfeils nach dem Einschlag.
+Die Klasse 'ArrowImpact' steuert das Verhalten eines Pfeils nach dem Einschlag.
 Sie sorgt dafür, dass der Pfeil realistisch im getroffenen Objekt stecken bleibt
 und nach einer bestimmten Zeit wieder verschwindet.
 
