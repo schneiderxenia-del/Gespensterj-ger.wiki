@@ -1,4 +1,4 @@
-# GameManagerVR
+# GameManager
 
 Zentrale Steuerungsinstanz für das gesamte Spiel.
 
